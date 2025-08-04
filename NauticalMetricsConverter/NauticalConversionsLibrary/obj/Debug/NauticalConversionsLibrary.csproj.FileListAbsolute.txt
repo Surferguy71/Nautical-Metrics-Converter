@@ -1,0 +1,6 @@
+C:\Users\johns\OneDrive\UAT\MS 539 Programming Concepts\NauticalConversionsLibrary\bin\Debug\NauticalConversionsLibrary.dll
+C:\Users\johns\OneDrive\UAT\MS 539 Programming Concepts\NauticalConversionsLibrary\bin\Debug\NauticalConversionsLibrary.pdb
+C:\Users\johns\OneDrive\UAT\MS 539 Programming Concepts\NauticalConversionsLibrary\obj\Debug\NauticalConversionsLibrary.csproj.AssemblyReference.cache
+C:\Users\johns\OneDrive\UAT\MS 539 Programming Concepts\NauticalConversionsLibrary\obj\Debug\NauticalConversionsLibrary.csproj.CoreCompileInputs.cache
+C:\Users\johns\OneDrive\UAT\MS 539 Programming Concepts\NauticalConversionsLibrary\obj\Debug\NauticalConversionsLibrary.dll
+C:\Users\johns\OneDrive\UAT\MS 539 Programming Concepts\NauticalConversionsLibrary\obj\Debug\NauticalConversionsLibrary.pdb
